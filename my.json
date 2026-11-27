@@ -56,7 +56,7 @@
                 {
                     "name": "live",
                     "urls": [
-                        "proxy://do=live&type=txt&ext=aHR0cDovL2hvbWUuanVuZGllLnRvcDo4MS9DYXQvdHYvbGl2ZS50eHQ="
+                        "https://live.zbds.top/tv/iptv6.m3u"
                     ]
                 }
             ],
