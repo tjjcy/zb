@@ -47,7 +47,7 @@
         {
             "name": "直播",
             "type": 0,
-            "url": "https://live.zbds.top/tv/iptv6.m3u",
+            "url": "https://live.zbds.top/tv/iptv4.m3u",
             "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
         },
         {
@@ -56,7 +56,7 @@
                 {
                     "name": "live",
                     "urls": [
-                        "https://live.zbds.top/tv/iptv6.m3u"
+                        "https://live.zbds.top/tv/iptv4.m3u"
                     ]
                 }
             ],
